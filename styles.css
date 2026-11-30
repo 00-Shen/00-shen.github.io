@@ -173,7 +173,7 @@ footer a:hover { color:white; }
 .pub-type.award { color:var(--amber); }
 .paper-link.is-pending { color:var(--muted); cursor:default; } /* paper not online yet (USER 11-11) */
 .paper-link.is-pending:hover { text-decoration:none; }
-.skills { max-width:760px; margin-top:44px; } /* Technical Skills under Experience (USER 11-13) */
+.skills { max-width:860px; margin-top:44px; } /* Technical Skills under Experience (USER 11-13); 860px keeps the longest row on one line at desktop width */
 .skill-list { margin:0; }
 .skill-list div { display:grid; grid-template-columns:185px 1fr; gap:30px; padding:13px 0; border-bottom:1px solid var(--line); }
 .skill-list dt { color:var(--ink); font-size:14px; font-weight:700; }
